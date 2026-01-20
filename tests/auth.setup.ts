@@ -2,7 +2,6 @@ import { test as setup } from '@playwright/test';
 // @ts-ignore
 import user from '../.auth/user.json';
 import * as fs from 'fs';
-require('dotenv').config();
 
 const authFile = '.auth/user.json';
 
